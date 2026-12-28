@@ -1,0 +1,81 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #aaa;
+    margin-top: 0;
+}
+
+canvas {
+    background-color: black;
+    border: 2px solid white;
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+}
+
+.game-controls {
+    margin: 20px auto;
+}
+
+.game-start {
+    margin: 20px auto;
+    padding: 15px;
+    width: fit-content;
+    min-width: 280px;
+    background-color: #1c1c1c;
+    border: 1px solid #555;
+    border-radius: 8px;
+}
+
+#modeDisplay {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #222;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#playNow {
+    background-color: #1d6f42;
+    border-color: #2ecc71;
+    font-weight: bold;
+}
+
+#playNow:hover:not(:disabled) {
+    background-color: #278f56;
+}
+
+.instructions {
+    color: #aaa;
+    font-size: 14px;
+}

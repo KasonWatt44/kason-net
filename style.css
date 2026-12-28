@@ -660,3 +660,72 @@ a.cert-card:focus-visible {
 a.cert-card:hover {
     border-color: var(--yellow);
 }
+
+.resume-download {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 22px;
+    background: var(--yellow);
+    color: var(--black);
+    border: 3px solid var(--white);
+    font-family: inherit;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.resume-download:hover {
+    background: var(--cyan);
+}
+
+.resume-download:focus-visible {
+    outline: 3px solid var(--yellow);
+    outline-offset: 4px;
+}
+/* CONTACT CENTER */
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-links a {
+    display: inline-block;
+    padding: 12px 18px;
+    background: var(--blue);
+    color: var(--white);
+    border: 3px solid var(--white);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-links a:hover {
+    background: var(--cyan);
+    color: var(--black);
+}
+
+.contact-links a:focus-visible {
+    outline: 3px solid var(--yellow);
+    outline-offset: 4px;
+}
+.arcade-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 18px;
+    background: var(--purple);
+    color: var(--white);
+    border: 3px solid var(--white);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.arcade-link:hover {
+    background: var(--cyan);
+    color: var(--black);
+}
+
+.arcade-link:focus-visible {
+    outline: 3px solid var(--yellow);
+    outline-offset: 4px;
+}

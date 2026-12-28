@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pong, basically.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Pong</h1>
+
+    <!-- Game Mode Selection -->
+    <div class="game-controls">
+
+        <button id="cpuMode">Player vs CPU</button>
+        <button id="pvpMode">Player vs Player</button>
+
+        <div class="game-start">
+            <p id="modeDisplay">
+                Game mode selected: Player vs CPU
+            </p>
+
+            <button id="playNow">Play Now</button>
+        </div>
+
+    </div>
+
+    <!-- Pong Game Canvas -->
+    <canvas
+        id="gameCanvas"
+        width="800"
+        height="500">
+    </canvas>
+
+    <!-- Controls -->
+    <p class="instructions">
+        Player 1: W / S | Player 2: ↑ / ↓
+    </p>
+
+    <!-- Restart -->
+    <button id="restartGame">Restart Game</button>
+
+    <!-- Load Pong JavaScript -->
+    <script src="game.js"></script>
+
+</body>
+</html>
