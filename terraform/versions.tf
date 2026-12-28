@@ -14,6 +14,12 @@ provider "aws" {
   profile = "kasonaws"
 }
 
+provider "aws" {
+  alias   = "virginia"
+  region  = "us-east-1"
+  profile = "kasonaws"
+}
+
 resource "aws_s3_bucket" "website" {
   bucket = "kason-net-829649332909"
 
