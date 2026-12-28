@@ -598,19 +598,6 @@ a {
     margin-bottom: 15px;
 }
 
-.cert-status {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 6px 10px;
-
-    background: var(--green);
-    color: var(--black);
-
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
 .cert-card {
     border-top-width: 8px;
     min-height: 280px;
@@ -655,4 +642,21 @@ a {
     .cert-card::before {
         display: none;
     }
+}
+/* Clickable certification cards */
+
+a.cert-card {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.cert-card:focus-visible {
+    outline: 4px solid var(--yellow);
+    outline-offset: 4px;
+}
+
+a.cert-card:hover {
+    border-color: var(--yellow);
 }
