@@ -1,0 +1,21 @@
+# Terraform state
+**/*.tfstate
+**/*.tfstate.*
+**/.terraform/
+**/crash.log
+**/crash.*.log
+
+# Local variable files
+**/*.tfvars
+**/*.tfvars.json
+
+# Credentials
+.env
+.env.*
+
+# AWS CLI installation files
+/aws/
+/awscliv2.zip
+
+# Temporary deployment files
+/deploy/
