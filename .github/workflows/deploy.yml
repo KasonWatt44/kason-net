@@ -1,0 +1,45 @@
+name: Deploy KASON.NET
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: production-deployment
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::829649332909:role/KasonNet-GitHubActions-Deploy
+          aws-region: us-east-2
+
+      - name: Prepare website files
+        run: |
+          mkdir -p deploy
+          cp index.html style.css script.js deploy/
+          cp -r arcade assets deploy/
+
+      - name: Deploy to S3
+        run: |
+          aws s3 sync deploy/ s3://kason-net-829649332909/ --delete
+
+      - name: Invalidate CloudFront cache
+        run: |
+          aws cloudfront create-invalidation \
+            --distribution-id E6Z9NYD5P23G2 \
+            --paths "/*"
